@@ -10,7 +10,7 @@ const articles = (await getCollection('articles', ({ data }) => !data.draft))
     id: a.id,
     title: a.data.title,
     excerpt: a.data.excerpt ?? '',
-    image: a.data.coverImage ?? a.data.thumbnail ?? '',
+    image: a.data.thumbnail ?? a.data.coverImage ?? '',
     tags: a.data.tags ?? [],
     author: a.data.author ?? '',
   }));
