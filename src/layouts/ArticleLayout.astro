@@ -223,6 +223,43 @@ function formatDate(d: Date): string {
   .article-content a:hover {
     text-decoration-color: #1A5BC4;
   }
+  .article-content .article-heading-links {
+    display: flex;
+    align-items: center;
+    flex-wrap: wrap;
+    gap: 0.5rem 1rem;
+    margin: 2.5rem 0 1rem;
+    padding-bottom: 0.5rem;
+    border-bottom: 1px solid #E9ECEF;
+  }
+  .article-heading-links h2,
+  .article-heading-links p {
+    margin: 0;
+    padding: 0;
+    border: 0;
+  }
+  .article-heading-links p {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 0.5rem;
+  }
+  .article-heading-links a {
+    padding: 0.375rem 0.75rem;
+    border-radius: 999px;
+    background: #EDF4FF;
+    font-size: 0.875rem;
+    font-weight: 600;
+    line-height: 1.5;
+    text-decoration: none;
+    white-space: nowrap;
+  }
+  .article-heading-links a::after {
+    content: ' →';
+  }
+  .article-heading-links a:is(:hover, :focus-visible) {
+    background: #DCEAFF;
+    text-decoration: underline;
+  }
   .article-content blockquote {
     border-left: 3px solid #DEE2E6;
     padding-left: 1rem;
